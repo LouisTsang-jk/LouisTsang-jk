@@ -10,7 +10,6 @@
 $ whoami
 > louis tsang — indie hacker, full-stack
 > currently:  lacuna — generate songs, stems, midi from text
-> previously: photodot.ai — ai image editing
 
 $ cat stack.txt
 > next.js · typescript · postgres · prisma · redis
@@ -39,7 +38,6 @@ $ ls ~/now
 
 <div align="center">
 
-[![website](https://img.shields.io/badge/-louis--tsang.com-A78BFA?style=for-the-badge&logo=safari&logoColor=white)](https://www.louis-tsang.com)
 [![lacuna](https://img.shields.io/badge/-lacuna.fm-A78BFA?style=for-the-badge&logo=spotify&logoColor=white)](https://www.lacuna.fm)
 [![email](https://img.shields.io/badge/-louistsangjk%40gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:louistsangjk@gmail.com)
 
